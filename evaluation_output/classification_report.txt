@@ -1,0 +1,10 @@
+Bone Fracture Detection — Classification Report
+=======================================================
+              precision    recall  f1-score   support
+
+    fracture     0.9899    0.9788    0.9843       897
+      normal     0.9786    0.9897    0.9841       876
+
+    accuracy                         0.9842      1773
+   macro avg     0.9842    0.9843    0.9842      1773
+weighted avg     0.9843    0.9842    0.9842      1773
